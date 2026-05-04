@@ -29,22 +29,42 @@ const Navbar = () => {
         }
       >
         <li>
-          <a href="#beranda" className="sm:ltext-lg text-base font-medium">
+          <a
+            href="#beranda"
+            className="relative sm:text-lg text-base font-medium 
+                       after:content-[''] after:absolute after:left-0 after:bottom-0 
+                       after:w-0 after:h-[2px] after:bg-white 
+                       after:transition-all after:duration-300 
+                       hover:after:w-full"
+          >
             Beranda
           </a>
         </li>
         <li>
-          <a href="#tentang" className="sm:text-lg text-base font-medium">
+          <a
+            href="#tentang"
+            className="relative sm:text-lg text-base font-medium 
+  after:content-[''] after:absolute after:left-0 after:bottom-0 
+  after:w-0 after:h-[2px] after:bg-white 
+  after:transition-all after:duration-300 
+  hover:after:w-full"
+          >
             Tentang
           </a>
         </li>
         <li>
-          <a href="#proyek" className="sm:text-lg text-base font-medium">
+          <a
+            href="#proyek"
+            className="relative sm:text-lg text-base font-medium  after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:w-full"
+          >
             Proyek
           </a>
         </li>
         <li>
-          <a href="#kontak" className="sm:text-lg  text-base font-medium">
+          <a
+            href="#kontak"
+            className="relative sm:text-lg text-base font-medium after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:w-full"
+          >
             Contact
           </a>
         </li>
